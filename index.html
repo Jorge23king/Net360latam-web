@@ -269,6 +269,8 @@
       .x-gate .x-btn--grad { background: linear-gradient(100deg, #6A3CFF 0%, #2A5BEA 55%, #0063D1 100%) #3A4FE8; color: #fff; }
       .x-gate .x-btn:disabled { background: #E4E7F2; color: #4A5378; cursor: not-allowed; transform: none; box-shadow: none; }
       .x-gate a { color: #2A5BEA; }
+      .x-gate__no { justify-self: start; min-height: 44px; padding: 0 22px; border: 1.5px solid rgba(10,15,44,.22); border-radius: 999px; background: #fff; font: 600 15px "Poppins", sans-serif; color: #0A0F2C; cursor: pointer; }
+      .x-gate__no:hover { border-color: #2A5BEA; color: #2A5BEA; }
       .x-gate li a, .x-gate__doc a { display: inline-flex; align-items: center; min-height: 44px; vertical-align: middle; }
       .x-formnote a { display: inline-flex; align-items: center; min-height: 44px; }
       .x-gate :focus-visible { outline: 2px solid #2A5BEA; outline-offset: 2px; }
@@ -288,7 +290,6 @@
           <ul class="x-nav__links">
             <li><a href="#soluciones">Soluciones</a></li>
             <li><a href="#rubros">Rubros</a></li>
-            <li><a href="#casos">Casos</a></li>
             <li><a href="#contacto">Contacto</a></li>
           </ul>
           <a class="x-btn x-btn--grad x-nav__cta" href="#contacto">Agenda una demo</a>
@@ -316,27 +317,6 @@
           </div>
         </section>
 
-        <section class="x-promo" aria-label="Promoción Black Week">
-          <div class="x-wrap">
-            <div class="x-promo__frame">
-              <p class="x-promo__sign" aria-hidden="true">BLACK <span>WEEK</span></p>
-              <h2>Black Week: implementación gratis hasta el 30 de noviembre</h2>
-              <p class="x-count__label">La promo termina en</p>
-              <ul class="x-count" id="x-count" aria-label="Tiempo restante hasta el 30 de noviembre de 2026, 23:59">
-                <li><b data-u="d">--</b><span>días</span></li>
-                <li><b data-u="h">--</b><span>horas</span></li>
-                <li><b data-u="m">--</b><span>min</span></li>
-                <li><b data-u="s">--</b><span>seg</span></li>
-              </ul>
-              <div class="x-promo__packs">
-                <p class="x-pack"><strong>Pack Pyme</strong><span class="x-pack__price">$49.990 <small>+ IVA/mes</small></span><span class="x-pack__feat">5 anexos, 1 número, 1.000 minutos y 300 SMS</span></p>
-                <p class="x-pack x-pack--pro"><span class="x-pack__ribbon">Más elegido</span><strong>Pack Pro</strong><span class="x-pack__price">$79.990 <small>+ IVA/mes</small></span><span class="x-pack__feat">10 anexos, 2.000 minutos y 500 SMS</span></p>
-              </div>
-              <small class="x-promo__fine">Contrato de 12 meses.</small>
-              <a class="x-btn x-promo__cta" href="#contacto">Lo quiero</a>
-            </div>
-          </div>
-        </section>
 
         <section class="x-light x-sec" id="soluciones">
           <div class="x-wrap">
@@ -380,14 +360,6 @@
               </ul>
             </div>
 
-            <div id="casos" style="scroll-margin-top:90px;margin-top:80px">
-              <p class="x-eyebrow">Casos</p>
-              <h2 class="x-h2">Resultados que buscamos repetir contigo</h2>
-              <div class="x-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
-                <article class="x-card x-case"><span class="x-case__label">Caso de ejemplo — reemplazar con cliente real</span><p class="x-case__fig x-gradtext">+35% contactabilidad</p><p>en cobranza</p></article>
-                <article class="x-card x-case"><span class="x-case__label">Caso de ejemplo — reemplazar con cliente real</span><p class="x-case__fig x-gradtext">Respuesta en menos de 1 minuto</p><p>24/7</p></article>
-                <article class="x-card x-case"><span class="x-case__label">Caso de ejemplo — reemplazar con cliente real</span><p class="x-case__fig x-gradtext">−30% llamadas repetidas</p><p>con historial único por cliente</p></article>
-              </div>
             </div>
           </div>
         </section>
@@ -486,16 +458,16 @@
         <button class="x-gate__more" type="button" id="x-gate-more" aria-expanded="false" aria-controls="x-gate-doc">Lee la Política de Privacidad completa</button>
         <div class="x-gate__doc" id="x-gate-doc" role="region" aria-label="Política de Privacidad completa" tabindex="0" hidden>
           <h3>Política de Privacidad y Tratamiento de Datos Personales</h3>
-          <p class="x-gate__ver">Versión 1.0 · Vigente desde el 25 de noviembre de 2026</p>
+          <p class="x-gate__ver">Versión 1.1 · Vigente desde el 7 de diciembre de 2026</p>
           <p>Se rige por la Ley N° 19.628 y se ajusta a los principios y derechos de la Ley N° 21.719, cuya entrada en vigencia quedó fijada para el 15 de octubre de 2027 por la Ley N° 21.855.</p>
           <h4>1. Responsable</h4>
           <p>Servicios Tecnológicos y Telecomunicaciones NET360 SpA, RUT 78.017.353-K, Huérfanos 669, piso 7, Santiago, Chile. Contacto: <a href="mailto:contacto@net360latam.com">contacto@net360latam.com</a>.</p>
           <h4>2. Datos que tratamos</h4>
-          <p>Formulario de contacto (nombre, empresa, cargo, correo, teléfono, mensaje); contacto por correo o teléfono; datos técnicos (IP, navegador, página, fecha y hora) para seguridad y funcionamiento. No usamos cookies publicitarias. No pedimos datos sensibles.</p>
+          <p>Formulario de contacto (nombre, empresa, cargo, correo, teléfono, mensaje); contacto por correo o teléfono; datos técnicos (IP, navegador, página, fecha y hora) para seguridad y funcionamiento. No usamos cookies ni rastreadores publicitarios o de analítica; solo guardamos en tu navegador si aceptaste esta política. No pedimos datos sensibles.</p>
           <h4>3. Finalidades</h4>
           <p>Responder consultas; coordinar demos y propuestas solicitadas; seguridad del sitio; mejorar el servicio con información agregada. No vendemos ni arrendamos datos.</p>
           <h4>4. Base de licitud</h4>
-          <p>Consentimiento (al aceptar esta política y escribirnos) y medidas precontractuales solicitadas. Puedes retirar el consentimiento en cualquier momento.</p>
+          <p>Consentimiento libre (al aceptar esta política y escribirnos) y medidas precontractuales solicitadas. Puedes rechazarla y seguir navegando el sitio; solo el formulario de contacto requiere aceptarla. Puedes retirar el consentimiento en cualquier momento.</p>
           <h4>5. Con quién compartimos</h4>
           <p>Proveedores de alojamiento web y correo electrónico, bajo confidencialidad; algunos pueden estar fuera de Chile, con niveles adecuados de protección; y autoridades cuando la ley lo exija.</p>
           <h4>6. Conservación</h4>
@@ -511,6 +483,8 @@
         </div>
         <label class="x-gate__check"><input type="checkbox" id="x-gate-ok" /> <span>He leído y acepto la Política de Privacidad y el tratamiento de mis datos personales.</span></label>
         <button class="x-btn x-btn--grad" type="button" id="x-gate-go" disabled>Aceptar y entrar</button>
+        <button class="x-gate__no" type="button" id="x-gate-no">Rechazar y seguir navegando</button>
+        <p class="x-gate__ver">Si rechazas, puedes ver el sitio, pero no enviar el formulario de contacto.</p>
       </div>
     </dialog>
 
@@ -525,7 +499,12 @@
         var closeBtn = document.getElementById("x-gate-close");
         var root = document.documentElement;
         var site = document.querySelector(".x-site");
+        var KEY = "net360_privacidad_v1";
         var accepted = false;
+        try { accepted = !!localStorage.getItem(KEY); } catch (e) {}
+        var rejected = false;
+        try { rejected = !!sessionStorage.getItem("net360_privacidad_rechazo"); } catch (e) {}
+        var noBtn = document.getElementById("x-gate-no");
         var lastFocus = null;
 
         function setDoc(open) {
@@ -535,7 +514,7 @@
         }
         function open(showDoc) {
           lastFocus = document.activeElement;
-          closeBtn.hidden = !accepted;
+          closeBtn.hidden = !(accepted || rejected);
           setDoc(!!showDoc);
           root.classList.add("x-locked");
           if (site) site.setAttribute("inert", "");
@@ -548,14 +527,17 @@
           else dlg.removeAttribute("open");
           root.classList.remove("x-locked");
           if (site) site.removeAttribute("inert");
-          if (lastFocus && lastFocus.focus && accepted && lastFocus !== document.body) lastFocus.focus();
+          if (lastFocus && lastFocus.focus && (accepted || rejected) && lastFocus !== document.body) lastFocus.focus();
         }
 
         ok.addEventListener("change", function () { go.disabled = !ok.checked; });
-        go.addEventListener("click", function () { if (!ok.checked) return; accepted = true; close(); });
-        closeBtn.addEventListener("click", function () { if (accepted) close(); });
+        go.addEventListener("click", function () { if (!ok.checked) return; accepted = true; try { localStorage.setItem(KEY, JSON.stringify({ v: "1.1", fecha: new Date().toISOString() })); } catch (e) {} close(); });
+        noBtn.addEventListener("click", function () { rejected = true; try { sessionStorage.setItem("net360_privacidad_rechazo", new Date().toISOString()); } catch (e) {} ok.checked = false; go.disabled = true; close(); });
+        window.xPrivOk = function () { return accepted; };
+        window.xPrivAsk = function () { open(false); };
+        closeBtn.addEventListener("click", function () { if (accepted || rejected) close(); });
         more.addEventListener("click", function () { setDoc(doc.hidden); });
-        dlg.addEventListener("cancel", function (e) { if (!accepted) e.preventDefault(); else { e.preventDefault(); close(); } });
+        dlg.addEventListener("cancel", function (e) { e.preventDefault(); if (accepted || rejected) close(); });
         dlg.addEventListener("keydown", function (e) {
           if (e.key !== "Tab") return;
           var f = Array.prototype.filter.call(
@@ -570,7 +552,7 @@
         document.querySelectorAll("[data-x-policy]").forEach(function (a) {
           a.addEventListener("click", function (e) { e.preventDefault(); open(true); });
         });
-        open(false);
+        if (!accepted && !rejected) open(false);
       })();
     </script>
     <script>
@@ -604,6 +586,7 @@
         f.addEventListener('submit', function (e) {
           e.preventDefault();
           if (!f.reportValidity()) return;
+          if (window.xPrivOk && !window.xPrivOk()) { msg('Para enviar, acepta la Política de Privacidad.', false); if (window.xPrivAsk) window.xPrivAsk(); return; }
           btn.disabled = true; var txt = btn.textContent; btn.textContent = 'Enviando…';
           fetch(f.action, { method: 'POST', body: new FormData(f) })
             .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })

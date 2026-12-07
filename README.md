@@ -14,11 +14,11 @@ Sitio estático: un solo `index.html`, sin compilación ni dependencias de servi
 3. Probar en escritorio y móvil, en una ventana de incógnito.
 
 ## Pendiente antes de salir a producción
-- **Popup de privacidad:** aparece en cada carga. Para que recuerde la aceptación, guardarla en `localStorage` con la clave `net360_privacidad_v1` al pulsar "Aceptar y entrar", y no mostrar el popup si ya existe.
+- ~~Popup de privacidad~~ (7-12-2026): recuerda la aceptación en `localStorage` (`net360_privacidad_v1`) y ofrece "Rechazar y seguir navegando" (se guarda en `sessionStorage`); el formulario solo envía si se aceptó.
 - **Formulario de contacto:** hoy no envía datos. Conectarlo a un endpoint (por ejemplo PHP mail o un formulario del servidor) que llegue a contacto@net360latam.com.
-- **Casos de clientes:** los tres casos llevan la marca "Caso de ejemplo — reemplazar con cliente real". Hay que cambiarlos por casos reales o quitarlos.
+- **Casos de clientes:** sección retirada el 7-12-2026 (eran ejemplos). Volver a agregarla solo con casos reales.
 - **Redes sociales:** los enlaces a LinkedIn, Facebook e Instagram van a las portadas genéricas. Hay que poner los perfiles reales de NET360.
-- **Black Week:** la cuenta regresiva termina el 30-11-2026 a las 23:59 (Santiago). Después de esa fecha hay que retirar o actualizar la sección.
+- **Black Week:** sección retirada el 7-12-2026 (promo terminó el 30-11-2026).
 - **Imágenes:** pesan entre 1,2 y 1,6 MB. Se recomienda convertirlas a WebP o JPG optimizado.
 - **SEO:** agregar las etiquetas og: y un favicon.
 
