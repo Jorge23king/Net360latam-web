@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="es-CL">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ventas con IA | NET360 LATAM</title>
+    <meta name="description" content="IA que responde, califica y agenda a cada lead al instante en voz, WhatsApp, SMS y correo, 24/7.">
+    <link rel="icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta property="og:title" content="Ningún lead se enfría | NET360 LATAM">
+    <meta property="og:description" content="IA que responde, califica y agenda a cada lead al instante en voz, WhatsApp, SMS y correo, 24/7.">
+    <meta property="og:image" content="https://net360latam.com/ventas/landing_ventas_hero.jpg">
+    <meta property="og:url" content="https://net360latam.com/ventas/">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
+    />
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <style>
+      .x-hero { min-height: clamp(460px, 62vh, 620px); }
+      .x-hero .hero__img { object-position: 65% 0; }
+      .btn.x-btn-main { background: var(--fill-primary); color: var(--text-primary-on); border-color: var(--fill-primary); font-weight: var(--weight-medium); }
+      .btn.x-btn-main:hover { box-shadow: inset 0 0 0 100px var(--hover-wash-primary-on); }
+      .btn.x-btn-alt { background: transparent; }
+      .x-hero .btn.x-btn-main { background: var(--hero-text); color: var(--hero-surface); border-color: var(--hero-text); }
+      .x-hero .btn.x-btn-alt { color: var(--hero-text); border-color: var(--hero-glass-stroke); }
+      .x-hero .btn.x-btn-alt::after { color: var(--hero-text-muted); }
+      .x-hero .btn.x-btn-alt:hover { box-shadow: inset 0 0 0 100px var(--hero-glass-faint); }
+      .x-hero .hero__copy { max-width: 34rem; }
+      .x-logo {
+        position: absolute;
+        top: clamp(20px, 3vw, 32px);
+        left: clamp(24px, 4vw, 48px);
+        width: clamp(120px, 14vw, 160px);
+        height: auto;
+        z-index: 1;
+      }
+      .x-note { font-size: var(--size-small); color: var(--hero-text-muted); }
+      .x-note a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+      .x-note a:hover { color: var(--hero-text); }
+      @media (max-width: 599px) {
+        .x-note a { display: inline-flex; align-items: center; min-height: var(--tap); margin: -13px 0; vertical-align: middle; }
+      }
+      .x-close { max-width: none; }
+      .x-close .callout__lead strong { font: var(--type-heading); display: block; margin-bottom: 4px; }
+      .x-close .fineprint a { color: inherit; }
+      .x-foot-brand { display: grid; gap: 8px; }
+      .x-foot-logo { width: 120px; height: auto; filter: brightness(0); }
+      :root[data-theme="dark"] .x-foot-logo { filter: none; }
+      @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .x-foot-logo { filter: none; } }
+      .x-foot-brand a { color: inherit; }
+      @media (max-width: 899px) {
+        .x-hero { display: block; min-height: 0; }
+        .x-hero .hero__img {
+          position: static;
+          display: block;
+          height: auto;
+          aspect-ratio: 1600 / 893;
+          object-fit: cover;
+          object-position: center;
+        }
+        .x-hero::after {
+          background: radial-gradient(ellipse at 0 0, var(--hero-scrim-strong) 0%, transparent 34%);
+          bottom: auto;
+          aspect-ratio: 1600 / 893;
+        }
+        .x-hero .hero__copy { max-width: none; padding: 24px 22px 28px; }
+        .x-logo { top: 14px; left: 16px; width: 104px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page" id="top">
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="hero x-hero">
+          <img class="hero__img" src="landing_ventas_hero.jpg" alt="Ejecutivo de ventas con headset en una oficina de noche, junto a íconos de teléfono, chat, carrito, crecimiento y apretón de manos" />
+          <img class="x-logo" src="net360-logo-blanco.png" alt="NET360" />
+          <div class="hero__copy">
+            <p class="hero__eyebrow">Ventas con IA</p>
+            <h1>Ningún lead se enfría</h1>
+            <p class="hero__sub">Agentes de IA que contactan a cada prospecto en minutos, califican, ofrecen y agendan o cierran la venta en voz, WhatsApp, SMS y correo.</p>
+            <div class="links">
+              <a class="btn x-btn-main" href="mailto:contacto@net360latam.com?subject=Demo%20Ventas%20con%20IA">Agendar demo</a>
+              <a class="btn x-btn-alt" href="https://api.whatsapp.com/send/?phone=56941595361&amp;text=Hola%20NET360%2C%20quiero%20saber%20m%C3%A1s%20de%20Ventas%20con%20IA&amp;type=phone_number&amp;app_absent=0" rel="noopener">Escríbenos por WhatsApp</a>
+            </div>
+            <p class="x-note">Al contactarnos aceptas nuestra <a href="https://soporte.net360latam.com/privacidad.html" target="_blank" rel="noopener">Política de privacidad</a></p>
+          </div>
+        </section>
+
+        <section class="section" id="problema" data-nav="Problema">
+          <div class="head">
+            <p class="head__eyebrow">El problema hoy</p>
+            <h2>Los leads se pierden entre la demora y el olvido.</h2>
+          </div>
+          <div class="cards">
+            <div><h3>Contacto tardío</h3><p>Leads que se contactan tarde o nunca.</p></div>
+            <div><h3>Horas marcando</h3><p>Ejecutivos que pierden horas marcando números que no contestan.</p></div>
+            <div><h3>Seguimientos olvidados</h3><p>El prospecto pidió que lo llamaran después, y nadie lo hizo.</p></div>
+            <div><h3>Canales sueltos</h3><p>Campañas por canal sin un historial común.</p></div>
+            <div><h3>Speech a ciegas</h3><p>Es difícil saber qué speech vende.</p></div>
+          </div>
+        </section>
+
+        <section class="section" id="como" data-nav="Cómo funciona">
+          <div class="head">
+            <p class="head__eyebrow">Cómo lo hace NET360</p>
+            <h2>Del lead al cierre, sin que nadie quede esperando.</h2>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <div class="step__intro"><p class="step__num">01</p><p class="step__eyebrow">Entrada</p></div>
+              <div><h3>Recibe el lead</h3><p>Desde tu web, formulario, campaña o base.</p></div>
+            </article>
+            <article class="step">
+              <div class="step__intro"><p class="step__num">02</p><p class="step__eyebrow">Contacto</p></div>
+              <div><h3>Lo contacta de inmediato</h3><p>La IA le habla en el canal que prefiere.</p></div>
+            </article>
+            <article class="step">
+              <div class="step__intro"><p class="step__num">03</p><p class="step__eyebrow">Calificación</p></div>
+              <div><h3>Califica y presenta la oferta</h3><p>Con tus preguntas y con tu speech.</p></div>
+            </article>
+            <article class="step">
+              <div class="step__intro"><p class="step__num">04</p><p class="step__eyebrow">Objeciones</p></div>
+              <div><h3>Responde dudas y objeciones</h3><p>Siempre dentro de tus reglas.</p></div>
+            </article>
+            <article class="step">
+              <div class="step__intro"><p class="step__num">05</p><p class="step__eyebrow">Cierre</p></div>
+              <div><h3>Agenda, cierra o deriva</h3><p>Pasa al ejecutivo el cliente listo para cerrar, con todo el historial.</p></div>
+            </article>
+            <article class="step">
+              <div class="step__intro"><p class="step__num">06</p><p class="step__eyebrow">Medición</p></div>
+              <div><h3>Mide qué convierte</h3><p>Dashboards y speech analytics para ver qué campaña y qué mensaje venden.</p></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="canales" data-nav="Canales">
+          <div class="head">
+            <p class="head__eyebrow">Canales</p>
+            <h2>Cada prospecto, en el canal donde responde.</h2>
+          </div>
+          <div class="cards">
+            <div><h3>Voz e IA conversacional</h3><p>Llamadas que conversan, califican y ofrecen como un ejecutivo.</p></div>
+            <div><h3>Discado automático</h3><p>Tus ejecutivos solo atienden llamadas que contestan.</p></div>
+            <div><h3>WhatsApp Business API</h3><p>Conversaciones y seguimiento en el canal que más se lee.</p></div>
+            <div><h3>SMS masivo</h3><p>Avisos y recordatorios que llegan a cualquier teléfono.</p></div>
+            <div><h3>Correo masivo con tu dominio</h3><p>Ofertas y seguimientos enviados con tu propia marca.</p></div>
+            <div><h3>Dashboards y speech analytics</h3><p>Qué campaña, canal y mensaje convierten, en un solo lugar.</p></div>
+          </div>
+        </section>
+
+        <section class="section" id="ventas" data-nav="Para qué">
+          <div class="head">
+            <p class="head__eyebrow">Para qué ventas</p>
+            <h2>Para seguros, telecom, financieras, retail y servicios.</h2>
+          </div>
+          <div class="cards">
+            <div><h3>Seguros y asistencias</h3><p>Venta de seguros y asistencias.</p></div>
+            <div><h3>Telecom</h3><p>Portabilidad y planes.</p></div>
+            <div><h3>Financieras</h3><p>Tarjetas y créditos.</p></div>
+            <div><h3>Retail y e-commerce</h3><p>Carritos abandonados y recompra.</p></div>
+            <div><h3>Clientes actuales</h3><p>Renovaciones y upselling.</p></div>
+          </div>
+        </section>
+
+        <section class="section" id="preguntas" data-nav="Preguntas">
+          <div class="head">
+            <p class="head__eyebrow">Preguntas frecuentes</p>
+            <h2>Lo que nos preguntan antes de partir.</h2>
+          </div>
+          <div class="cards">
+            <div><h3>¿Reemplaza a mis vendedores?</h3><p>No. Hace el primer contacto, el seguimiento y la calificación, y les entrega clientes listos para cerrar.</p></div>
+            <div><h3>¿Usa mi speech?</h3><p>Sí. Se configura con tus guiones, ofertas y reglas comerciales.</p></div>
+            <div><h3>¿Cumple la normativa?</h3><p>Se configura con tus horarios y consentimientos, conforme a la Ley 19.628 de protección de datos y la normativa de telemarketing vigente.</p></div>
+            <div><h3>¿Se conecta con mi CRM?</h3><p>Sí, nos integramos con tu CRM o base de leads.</p></div>
+          </div>
+        </section>
+
+        <section class="section" id="contacto" data-nav="Contacto">
+          <aside class="callout x-close" aria-label="Contacto">
+            <p class="callout__lead"><strong>¿Conversamos?</strong> Te mostramos cómo se vería en tu operación.</p>
+            <div class="links">
+              <a class="btn x-btn-main" href="mailto:contacto@net360latam.com?subject=Demo%20Ventas%20con%20IA">Agendar demo</a>
+              <a class="btn x-btn-alt" href="https://api.whatsapp.com/send/?phone=56941595361&amp;text=Hola%20NET360%2C%20quiero%20saber%20m%C3%A1s%20de%20Ventas%20con%20IA&amp;type=phone_number&amp;app_absent=0" rel="noopener">Escríbenos por WhatsApp</a>
+            </div>
+            <p class="fineprint">Al contactarnos aceptas nuestra <a class="link" href="https://soporte.net360latam.com/privacidad.html" target="_blank" rel="noopener">Política de privacidad</a></p>
+            <p>Síguenos en <a class="link" href="https://www.instagram.com/net360latam/" target="_blank" rel="noopener">@net360latam</a></p>
+          </aside>
+        </section>
+      </main>
+      <footer class="foot">
+        <div class="x-foot-brand">
+          <img class="x-foot-logo" src="net360-logo-blanco.png" alt="NET360" />
+          <p><strong>NET360 LATAM</strong> · Huérfanos 669, piso 7, Santiago, Chile</p>
+          <p>
+            <a class="link" href="https://net360latam.com" target="_blank" rel="noopener">net360latam.com</a> ·
+            <a class="link" href="mailto:contacto@net360latam.com">contacto@net360latam.com</a> ·
+            <a class="link" href="https://soporte.net360latam.com/privacidad.html" target="_blank" rel="noopener">Política de privacidad</a>
+          </p>
+        </div>
+        <nav aria-label="Volver a las secciones" data-auto></nav>
+      </footer>
+    </div>
+    <script src="hark.js"></script>
+  </body>
+</html>
