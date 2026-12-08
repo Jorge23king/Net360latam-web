@@ -28,6 +28,22 @@
         height: 32px;
         width: auto;
       }
+      .hero .hero__img { object-position: 60% 30%; }
+      @media (max-width: 899px) {
+        .hero .hero__img {
+          position: static;
+          height: auto;
+          aspect-ratio: 1600 / 893;
+          object-fit: cover;
+          object-position: 60% 30%;
+        }
+        .hero::after {
+          inset: 0 0 auto 0;
+          aspect-ratio: 1600 / 893;
+          background: linear-gradient(to bottom right, var(--hero-scrim-side) 0%, transparent 45%);
+        }
+        .hero .hero__copy { padding-top: 24px; padding-bottom: 28px; }
+      }
       .hero .x-hero-note { font: var(--type-caption); color: var(--hero-text-muted); }
       .hero .x-hero-note .link { color: inherit; }
       .x-close { display: grid; gap: 14px; }
