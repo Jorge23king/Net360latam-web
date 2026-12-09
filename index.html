@@ -156,6 +156,18 @@
       @media (max-width: 960px) { .x-sol { grid-template-columns: repeat(2, 1fr); } .x-sol__card, .x-sol__card--feat { grid-column: span 1; } .x-sol__card:nth-child(5) { grid-column: span 2; } .x-sol__card:nth-child(5) .x-sol__media { aspect-ratio: 3/2; } }
       @media (max-width: 960px) and (min-width: 621px) { .x-sol__card:nth-child(5) { flex-direction: row; } .x-sol__card:nth-child(5) .x-sol__media { flex: 0 0 calc(50% - 11px); } .x-sol__card:nth-child(5) .x-sol__body { align-self: center; } }
       @media (max-width: 620px) { .x-sol { grid-template-columns: 1fr; } .x-sol__card, .x-sol__card--feat, .x-sol__card:nth-child(5) { grid-column: auto; } }
+      .x-ia { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 44px; }
+      .x-ia__card { display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #fff; border: 1px solid rgba(106,60,255,.12); box-shadow: 0 12px 34px rgba(10,15,44,.07); text-decoration: none; color: inherit; transition: transform .35s ease, box-shadow .35s ease; }
+      .x-ia__card:hover, .x-ia__card:focus-visible { transform: translateY(-4px); box-shadow: 0 22px 48px rgba(0,63,180,.16); }
+      .x-ia__media { aspect-ratio: 3/2; overflow: hidden; margin: 0; background: var(--light); }
+      .x-ia__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .x-ia__body { padding: 22px 24px 26px; display: flex; flex-direction: column; flex: 1; }
+      .x-ia__card h3 { font-size: 19px; font-weight: 600; color: var(--navy); }
+      .x-ia__card p { font-size: 15px; color: var(--muted); margin-top: 8px; flex: 1; }
+      .x-ia__more { margin-top: 16px; font-weight: 600; font-size: 15px; color: #6A3CFF; }
+      @media (max-width: 1060px) { .x-ia { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 620px) { .x-ia { grid-template-columns: 1fr; } }
+      @media (prefers-reduced-motion: reduce) { .x-ia__card { transition: none; } .x-ia__card:hover { transform: none; } }
       @media (prefers-reduced-motion: reduce) { .x-sol__card, .x-sol__media img { transition: none; } .x-sol__card:hover .x-sol__media img { transform: none; } }
       .x-glassd { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.14); border-radius: 28px; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
 
@@ -299,6 +311,7 @@
           <button class="x-burger" type="button" aria-label="Abrir menú" aria-expanded="false" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('is-open');this.setAttribute('aria-expanded',o)">☰</button>
           <ul class="x-nav__links">
             <li><a href="#soluciones">Soluciones</a></li>
+            <li><a href="#ia">Soluciones con IA</a></li>
             <li><a href="#rubros">Rubros</a></li>
             <li><a href="#contacto">Contacto</a></li>
           </ul>
@@ -340,6 +353,19 @@
               <article class="x-sol__card"><figure class="x-sol__media"><img src="img/s-analitica.png" alt="Equipo revisando reportes y métricas de llamadas en pantalla" loading="lazy" /></figure><div class="x-sol__body"><h3>Análisis de llamadas con IA</h3><p>Transcribe, mide calidad y detecta emociones en cada conversación.</p></div></article>
               <article class="x-sol__card x-sol__card--feat"><figure class="x-sol__media"><img src="img/s-discador.png" alt="Ejecutiva conversando con un cliente desde su puesto de trabajo" loading="lazy" /></figure><div class="x-sol__body"><h3>Discador con detección de contestadora</h3><p>Tu equipo habla solo con personas: filtra buzones y máquinas.</p></div></article>
               <article class="x-sol__card x-sol__card--feat"><figure class="x-sol__media"><img src="img/s-video.png" alt="Agente atendiendo a un cliente por videollamada" loading="lazy" /></figure><div class="x-sol__body"><h3>Videoatención</h3><p>Valida identidad y cierra procesos cara a cara, en tiempo real.</p></div></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="x-light x-sec" id="ia" style="padding-top:0">
+          <div class="x-wrap">
+            <p class="x-eyebrow">Soluciones con IA</p>
+            <h2 class="x-h2">Inteligencia artificial para cada área de tu empresa</h2>
+            <div class="x-ia">
+              <a class="x-ia__card" href="cobranza/"><figure class="x-ia__media"><img src="cobranza/landing_cobranza_hero.jpg" alt="Persona recibiendo un recordatorio de pago" loading="lazy" /></figure><div class="x-ia__body"><h3>Cobranza con IA</h3><p>Contacta, negocia y agenda pagos en voz, WhatsApp, SMS y correo, con tus reglas.</p><span class="x-ia__more">Conocer más →</span></div></a>
+              <a class="x-ia__card" href="ventas/"><figure class="x-ia__media"><img src="ventas/landing_ventas_hero.jpg" alt="Ejecutivo de ventas con headset" loading="lazy" /></figure><div class="x-ia__body"><h3>Ventas con IA</h3><p>Ningún lead se enfría: contacta en minutos, califica y agenda o cierra la venta.</p><span class="x-ia__more">Conocer más →</span></div></a>
+              <a class="x-ia__card" href="atencion/"><figure class="x-ia__media"><img src="atencion/landing_atencion_hero.jpg" alt="Asesora de atención al cliente con headset" loading="lazy" /></figure><div class="x-ia__body"><h3>Atención al cliente con IA</h3><p>Responde 24/7 en todos los canales y deriva a tu equipo con todo el contexto.</p><span class="x-ia__more">Conocer más →</span></div></a>
+              <a class="x-ia__card" href="soporte-ia/"><figure class="x-ia__media"><img src="soporte-ia/landing_soporte_hero.jpg" alt="Especialista de soporte técnico frente a dos monitores" loading="lazy" /></figure><div class="x-ia__body"><h3>Soporte técnico con IA</h3><p>Resuelve el primer nivel al instante, abre tickets y escala solo lo complejo.</p><span class="x-ia__more">Conocer más →</span></div></a>
             </div>
           </div>
         </section>
