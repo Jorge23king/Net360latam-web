@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="es-CL">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NET360 y ADA360: atención con IA para tu pyme</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
+    />
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <style>
+      /* Logo plate: logos are dark on transparent, so they sit on a light plate in both themes */
+      .x-logo { display: flex; align-items: center; height: 88px; padding: 16px 20px; margin-bottom: 18px; border-radius: var(--r-s); background: #fff; border: 1px solid var(--stroke-secondary); }
+      .x-logo img { max-height: 56px; max-width: 220px; width: auto; height: auto; }
+      .x-lead { font: var(--type-heading); margin-bottom: 10px; text-wrap: balance; }
+      .cards .links { margin-top: 18px; }
+      .x-tagline { font: var(--type-label); color: var(--text-secondary); }
+
+      /* NET360 brand palette, applied on request */
+      :root {
+        --sans: "Poppins", "Geist", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+        --x-violeta: #6A3CFF; --x-azul: #007BFF; --x-celeste: #55B1FA; --x-turquesa: #00D1C1; --x-navy: #0A0F2C;
+        --x-violeta-text: light-dark(#6A3CFF, #a993ff);
+        --x-azul-text: light-dark(#0062cc, #55B1FA);
+      }
+      .section .head__eyebrow { color: var(--x-violeta-text); font-weight: var(--weight-medium); }
+
+      /* Hero: navy to violeta overlay, dark glass callout */
+      .x-hero { --hero-glass: rgb(106 60 255 / 0.42); --hero-glass-stroke: rgb(85 177 250 / 0.45); background: var(--x-navy); }
+      .x-hero::after {
+        background:
+          linear-gradient(to top, rgb(10 15 44 / 0.88) 0%, rgb(10 15 44 / 0.4) 45%, transparent 70%),
+          linear-gradient(100deg, rgb(10 15 44 / 0.78) 0%, rgb(106 60 255 / 0.32) 55%, transparent 85%);
+      }
+      .x-hero > .callout {
+        color-scheme: dark;
+        --text-primary: #f5f5f7; --text-secondary: #c8cdea;
+        background: rgb(10 15 44 / 0.8);
+        border-color: rgb(85 177 250 / 0.4);
+        color: #f5f5f7;
+      }
+      .x-hero .callout .link, .x-band .link, .x-foot .link { color: var(--x-celeste); text-decoration-color: rgb(85 177 250 / 0.5); }
+      .x-hero .callout .link:hover, .x-band .link:hover, .x-foot .link:hover { text-decoration-color: currentColor; }
+
+      /* Main WhatsApp button */
+      .x-wa { background: var(--x-turquesa); color: var(--x-navy); border-color: transparent; font-weight: var(--weight-bold); }
+      .x-wa:hover { box-shadow: inset 0 0 0 100px rgb(10 15 44 / 0.1); }
+      .x-wa[target="_blank"]::after { color: inherit; }
+
+      /* Section 1: brand cards with gradient borders */
+      .cards > .x-card { border: 2px solid transparent; }
+      .cards > .x-card--ada { background: linear-gradient(color-mix(in srgb, var(--x-violeta) 8%, var(--fill-primary-on)), color-mix(in srgb, var(--x-azul) 8%, var(--fill-primary-on))) padding-box, linear-gradient(135deg, var(--x-violeta), var(--x-azul)) border-box; }
+      .cards > .x-card--net { background: linear-gradient(color-mix(in srgb, var(--x-azul) 8%, var(--fill-primary-on)), color-mix(in srgb, var(--x-turquesa) 8%, var(--fill-primary-on))) padding-box, linear-gradient(135deg, var(--x-azul), var(--x-turquesa)) border-box; }
+      .x-card--ada .x-lead { color: var(--x-violeta-text); }
+      .x-card--net .x-lead { color: var(--x-azul-text); }
+      .x-btn-violeta { background: var(--x-violeta); color: #fff; border-color: transparent; font-weight: var(--weight-bold); }
+      .x-btn-ghost { border-color: var(--x-violeta-text); color: var(--x-violeta-text); }
+      .x-btn-navy { background: var(--x-navy); color: #fff; border-color: var(--x-turquesa); font-weight: var(--weight-bold); }
+      .x-btn-violeta[target="_blank"]::after, .x-btn-ghost[target="_blank"]::after, .x-btn-navy[target="_blank"]::after { color: inherit; }
+
+      /* Soluciones: one palette color per card */
+      .cards > .x-tint {
+        background: linear-gradient(var(--c), var(--c)) top / 100% 5px no-repeat, color-mix(in srgb, var(--c) 12%, var(--fill-primary-on));
+        padding-top: 26px;
+      }
+      .x-tint--violeta { --c: var(--x-violeta); --on: #fff; --t: var(--x-violeta-text); }
+      .x-tint--azul { --c: var(--x-azul); --on: #fff; --t: var(--x-azul-text); }
+      .x-tint--celeste { --c: var(--x-celeste); --on: var(--x-navy); --t: light-dark(#0b5d9e, #55B1FA); }
+      .x-tint--turquesa { --c: var(--x-turquesa); --on: var(--x-navy); --t: light-dark(#00756c, #00D1C1); }
+      .x-icon { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 14px; border-radius: var(--r-s); background: var(--c); color: var(--on); }
+      .x-icon svg { width: 22px; height: 22px; }
+      .x-tint .link { color: var(--t); text-decoration-color: currentColor; font-weight: var(--weight-medium); }
+
+      /* Cómo partimos: numbers in gradient circles */
+      .x-steps .step__num {
+        display: grid; place-items: center; width: 72px; height: 72px; border-radius: 50%;
+        background: var(--x-violeta) linear-gradient(135deg, var(--x-violeta), var(--x-azul));
+        color: #fff; font: var(--weight-bold) 26px/1 var(--sans);
+        box-shadow: 0 8px 24px rgb(106 60 255 / 0.3);
+      }
+      @media (max-width: 899px) {
+        .x-steps .step__intro { align-items: center; }
+        .x-steps .step__num { width: 52px; height: 52px; font-size: 20px; }
+      }
+
+      /* Contact band: navy with a violeta to turquesa accent */
+      .x-band {
+        color-scheme: dark;
+        --text-primary: #f5f5f7; --text-secondary: #c8cdea;
+        --fill-tertiary: #181e3f;
+        --stroke-secondary: rgb(255 255 255 / 0.12); --stroke-primary: rgb(255 255 255 / 0.24);
+        --x-violeta-text: #b3a0ff;
+        position: relative; overflow: hidden;
+        padding: clamp(32px, 4.5vw, 56px) clamp(20px, 4vw, 48px);
+        border-top: 0; border-radius: var(--r-xl);
+        background: var(--x-navy) radial-gradient(120% 90% at 100% 0%, rgb(106 60 255 / 0.28), transparent 60%);
+        color: #f5f5f7;
+      }
+      .x-band .cards > div { background-color: #181e3f; }
+      .x-foot nav a { background-color: #1c2248; }
+      .x-band::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: linear-gradient(90deg, var(--x-violeta), var(--x-turquesa)); }
+      .x-band .callout {
+        background: linear-gradient(#141a3d, #141a3d) padding-box, linear-gradient(135deg, var(--x-violeta), var(--x-turquesa)) border-box;
+        border: 1.5px solid transparent; color: #f5f5f7;
+      }
+
+      /* Footer: navy */
+      .x-foot {
+        color-scheme: dark;
+        --text-primary: #f5f5f7; --text-secondary: #c8cdea;
+        --fill-tertiary: #1c2248; --hover-wash: rgb(255 255 255 / 0.08);
+        padding: 28px clamp(20px, 4vw, 40px);
+        border-top: 0; border-radius: var(--r-xl);
+        background: var(--x-navy) linear-gradient(90deg, var(--x-violeta), var(--x-turquesa)) top / 100% 3px no-repeat;
+        color: var(--text-secondary);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page" id="top">
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="hero x-hero">
+          <img class="hero__img" src="hero-pymes.jpg" alt="Dueña de un almacén con su celular, junto a Ada, la agente de IA, en holograma" />
+          <div class="hero__copy">
+            <p class="hero__eyebrow">Para pymes de PymeRed</p>
+            <h1>Tu pyme atiende por WhatsApp, las 24 horas, con IA.</h1>
+            <p class="hero__sub">Voz, WhatsApp, SMS y correo en una sola conversación. Elige por dónde quieres partir.</p>
+          </div>
+          <aside class="callout" aria-label="Conéctate">
+            <p class="callout__head">Conversemos</p>
+            <p class="callout__lead"><strong>Escríbenos y te ayudamos a partir.</strong> O conoce cada plataforma.</p>
+            <div class="links">
+              <a class="btn x-wa" href="https://wa.me/56941595361?text=Hola%20NET360%2C%20los%20vi%20en%20PymeRed" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+              <a class="link" href="https://ada360.cl" target="_blank" rel="noopener">Conocer ADA360</a>
+              <a class="link" href="https://net360latam.com" target="_blank" rel="noopener">Conocer NET360</a>
+            </div>
+          </aside>
+          <p class="hero__credit">Imagen generada con IA</p>
+        </section>
+
+        <section class="section" id="camino" data-nav="Elige">
+          <div class="head">
+            <p class="head__eyebrow">Elige tu camino</p>
+            <h2>Un agente de IA, o las comunicaciones de tu empresa.</h2>
+          </div>
+          <div class="cards">
+            <div class="x-card x-card--ada">
+              <div class="x-logo"><img src="ada-logo.png" alt="ADA360" /></div>
+              <h3>ADA360</h3>
+              <p class="x-lead">Tu agente de IA que atiende 24/7</p>
+              <p>ADA atiende por WhatsApp, voz, SMS, email y webchat. Responde con la información de tu empresa, crea tickets y agenda, y pasa la conversación a una persona con todo el contexto.</p>
+              <div class="links">
+                <a class="btn x-btn-violeta" href="https://ada360.cl" target="_blank" rel="noopener">Ir a ada360.cl</a>
+                <a class="btn x-btn-ghost" href="https://demo.ada360.cl" target="_blank" rel="noopener">Ver demo</a>
+              </div>
+            </div>
+            <div class="x-card x-card--net">
+              <div class="x-logo"><img src="net360-logo-sm.png" alt="NET360 LATAM" /></div>
+              <h3>NET360 LATAM</h3>
+              <p class="x-lead">Comunicaciones para empresas</p>
+              <ul>
+                <li>Telefonía IP</li>
+                <li>SMS masivo con reporte de entrega</li>
+                <li>WhatsApp Business</li>
+                <li>Contact center</li>
+              </ul>
+              <div class="links">
+                <a class="btn x-btn-navy" href="https://net360latam.com" target="_blank" rel="noopener">Ir a net360latam.com</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="soluciones" data-nav="Soluciones">
+          <div class="head">
+            <p class="head__eyebrow">Soluciones con IA</p>
+            <h2>Parte por lo que más necesita tu pyme.</h2>
+          </div>
+          <div class="cards">
+            <div class="x-tint x-tint--violeta">
+              <span class="x-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg></span>
+              <h3>Cobranza con IA</h3>
+              <p><a class="link" href="https://net360latam.com/cobranza/" target="_blank" rel="noopener">Ver cobranza</a></p>
+            </div>
+            <div class="x-tint x-tint--azul">
+              <span class="x-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
+              <h3>Ventas con IA</h3>
+              <p><a class="link" href="https://net360latam.com/ventas/" target="_blank" rel="noopener">Ver ventas</a></p>
+            </div>
+            <div class="x-tint x-tint--celeste">
+              <span class="x-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg></span>
+              <h3>Atención al cliente con IA</h3>
+              <p><a class="link" href="https://net360latam.com/atencion/" target="_blank" rel="noopener">Ver atención</a></p>
+            </div>
+            <div class="x-tint x-tint--turquesa">
+              <span class="x-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-4-4 1.3-1.3a4 4 0 0 0-5-5L3 9l6-6 2 2-1.3 1.3"/></svg></span>
+              <h3>Soporte técnico con IA</h3>
+              <p><a class="link" href="https://net360latam.com/soporte-ia/" target="_blank" rel="noopener">Ver soporte</a></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="pasos" data-nav="Cómo partimos">
+          <div class="head">
+            <p class="head__eyebrow">Cómo partimos</p>
+            <h2>Tres pasos y tu pyme ya atiende con IA.</h2>
+          </div>
+          <div class="steps x-steps">
+            <article class="step">
+              <div class="step__intro"><p class="step__num">01</p><p class="step__eyebrow">Conversemos</p></div>
+              <div>
+                <h3>Escríbenos por WhatsApp o pide la demo</h3>
+              </div>
+            </article>
+            <article class="step">
+              <div class="step__intro"><p class="step__num">02</p><p class="step__eyebrow">Configuramos</p></div>
+              <div>
+                <h3>Tus canales y a ADA con tu información</h3>
+              </div>
+            </article>
+            <article class="step">
+              <div class="step__intro"><p class="step__num">03</p><p class="step__eyebrow">Atienden juntos</p></div>
+              <div>
+                <h3>Tu equipo y ADA, desde una sola consola</h3>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section x-band" id="contacto" data-nav="Contacto">
+          <div class="head">
+            <p class="head__eyebrow">Contacto</p>
+            <h2>Escríbenos, llámanos o visítanos en Santiago.</h2>
+          </div>
+          <div class="pair">
+            <div class="cards">
+              <div>
+                <h3>NET360 LATAM</h3>
+                <ul>
+                  <li>WhatsApp y teléfono <a class="link" href="tel:+56941595361">+56 9 4159 5361</a></li>
+                  <li><a class="link" href="mailto:contacto@net360latam.com">contacto@net360latam.com</a></li>
+                  <li>Huérfanos 669, piso 7, Santiago, Chile</li>
+                </ul>
+              </div>
+            </div>
+            <aside class="callout" aria-label="WhatsApp">
+              <p class="callout__head">WhatsApp</p>
+              <p class="callout__lead"><strong>Cuéntanos de tu pyme.</strong> Te respondemos por WhatsApp.</p>
+              <p class="fineprint">Al escribirnos aceptas nuestra <a class="link" href="https://soporte.net360latam.com/privacidad.html" target="_blank" rel="noopener">Política de privacidad</a>.</p>
+              <a class="btn x-wa" href="https://wa.me/56941595361?text=Hola%20NET360%2C%20los%20vi%20en%20PymeRed" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+            </aside>
+          </div>
+        </section>
+      </main>
+      <footer class="foot x-foot">
+        <p>NET360 LATAM · ADA360 es una plataforma de NET360 · Santiago, Chile</p>
+        <p class="x-tagline">One Intelligence. Every Conversation.</p>
+        <p><a class="link" href="https://soporte.net360latam.com/privacidad.html" target="_blank" rel="noopener">Política de privacidad</a></p>
+        <nav aria-label="Volver a las secciones" data-auto></nav>
+      </footer>
+    </div>
+    <script src="hark.js"></script>
+  </body>
+</html>
